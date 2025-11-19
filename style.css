@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #fff;
+    color: #1d1d1f;
+    line-height: 1.4;
+}
+
+/* Скрываем страницы по умолчанию */
+.headphones-page,
+.tech-page,
+.support-page,
+.product-detail-page {
+    display: none;
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(20px);
+    height: 44px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-content {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 22px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1d1d1f;
+    font-size: 12px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+/* Главный заголовок */
+.hero {
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #1d1d1f;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 21px;
+    color: #86868b;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* Продукты */
+.products {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: #f5f5f7;
+    border-radius: 18px;
+    padding: 40px 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #86868b;
+    margin-bottom: 20px;
+}
+
+/* Кнопки */
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: #0071e3;
+    color: white;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #0071e3;
+    border: 1px solid #0071e3;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Футер */
+footer {
+    background: #f5f5f7;
+    padding: 40px 20px;
+    text-align: center;
+    color: #86868b;
+    font-size: 12px;
+}
+
+/* Стили для страницы наушников */
+.headphones-hero {
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #1d1d1f 0%, #000000 100%);
+    color: white;
+}
+
+.headphones-hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.headphones-hero h2 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #86868b;
+    margin-bottom: 20px;
+}
+
+.headphones-hero p {
+    font-size: 21px;
+    color: #86868b;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.headphones-products {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.headphones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.headphones-card {
+    background: #1d1d1f;
+    border-radius: 18px;
+    padding: 40px 20px;
+    text-align: center;
+    transition: transform 0.3s;
+    color: white;
+}
+
+.headphones-card:hover {
+    transform: translateY(-5px);
+}
+
+.headphones-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.headphones-card p {
+    color: #86868b;
+    margin-bottom: 20px;
+}
+
+.back-button {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    background: #0071e3;
+    color: white;
+    transition: all 0.3s;
+}
+
+.back-button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Стили для страницы технологий */
+.tech-hero {
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+}
+
+.tech-products {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.tech-card {
+    background: #f5f5f7;
+    border-radius: 18px;
+    padding: 40px 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+}
+
+.tech-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.tech-card p {
+    color: #86868b;
+    margin-bottom: 20px;
+}
+
+.tech-card img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Стили для страницы поддержки */
+.support-hero {
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+}
+
+.contact-info {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info p {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #1d1d1f;
+}
+
+/* Стили для страницы деталей продукта */
+.detail-hero {
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+}
+
+.detail-products {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.detail-card {
+    background: #f5f5f7;
+    border-radius: 18px;
+    padding: 40px 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+}
+
+.detail-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.detail-card p {
+    color: #86868b;
+    margin-bottom: 20px;
+}
